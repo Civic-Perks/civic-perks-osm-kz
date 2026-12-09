@@ -1,0 +1,176 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "KZ",
+  "name": "Kazakhstan"
+ },
+ "at": "2026-12-09T16:12:02Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 189399,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 9642,
+   "bytes": 899785,
+   "south": 39.6202,
+   "north": 42.4273
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 9852,
+   "bytes": 899754,
+   "south": 42.4272,
+   "north": 43.168
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 10547,
+   "bytes": 899753,
+   "south": 43.1679,
+   "north": 43.2354
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 10363,
+   "bytes": 899821,
+   "south": 43.2353,
+   "north": 43.2689
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 10013,
+   "bytes": 899779,
+   "south": 43.2688,
+   "north": 43.3507
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 10933,
+   "bytes": 899748,
+   "south": 43.3506,
+   "north": 43.6793
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 10671,
+   "bytes": 899741,
+   "south": 43.6792,
+   "north": 44.8863
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 10719,
+   "bytes": 899849,
+   "south": 44.8862,
+   "north": 46.0749
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 10518,
+   "bytes": 899807,
+   "south": 46.0748,
+   "north": 47.3599
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 10245,
+   "bytes": 899837,
+   "south": 47.3599,
+   "north": 49.4144
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 9150,
+   "bytes": 899960,
+   "south": 49.4144,
+   "north": 49.9014
+  },
+  {
+   "file": "places/part-0012.json",
+   "count": 9702,
+   "bytes": 899776,
+   "south": 49.9013,
+   "north": 50.2811
+  },
+  {
+   "file": "places/part-0013.json",
+   "count": 9636,
+   "bytes": 899753,
+   "south": 50.281,
+   "north": 50.5664
+  },
+  {
+   "file": "places/part-0014.json",
+   "count": 10318,
+   "bytes": 899732,
+   "south": 50.5663,
+   "north": 51.1309
+  },
+  {
+   "file": "places/part-0015.json",
+   "count": 9530,
+   "bytes": 899799,
+   "south": 51.1309,
+   "north": 51.2008
+  },
+  {
+   "file": "places/part-0016.json",
+   "count": 8926,
+   "bytes": 899737,
+   "south": 51.2007,
+   "north": 51.804
+  },
+  {
+   "file": "places/part-0017.json",
+   "count": 9862,
+   "bytes": 899768,
+   "south": 51.8039,
+   "north": 52.6535
+  },
+  {
+   "file": "places/part-0018.json",
+   "count": 9524,
+   "bytes": 899786,
+   "south": 52.6538,
+   "north": 53.2852
+  },
+  {
+   "file": "places/part-0019.json",
+   "count": 9248,
+   "bytes": 857208,
+   "south": 53.2852,
+   "north": 55.4657
+  }
+ ],
+ "bytes": 17053393,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 15952,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 8390,
+    "bytes": 899746,
+    "south": 40.56,
+    "north": 49.7669
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 7562,
+    "bytes": 833186,
+    "south": 49.7675,
+    "north": 55.4863
+   }
+  ],
+  "bytes": 1732932
+ },
+ "repository": "civic-perks-osm-kz",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
