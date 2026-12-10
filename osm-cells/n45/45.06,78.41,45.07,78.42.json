@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.06,"west":78.41,"north":45.07,"east":78.42},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3887664843",45.06104,78.41871,"Qazaq Oil","amenity/fuel"],["way/512233169",45.06219,78.41563,"Городское кладбище","landuse/cemetery"]]}

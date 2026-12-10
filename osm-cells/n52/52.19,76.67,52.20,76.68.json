@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.19,"west":76.67,"north":52.2,"east":76.68},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3803116585",52.19261,76.67892,"Бастау","public_transport/station"],["way/1056634239",52.19289,76.67824,"","public_transport/platform"]]}

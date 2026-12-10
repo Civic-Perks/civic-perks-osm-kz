@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":43.51,"west":68.56,"north":43.52,"east":68.57},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9831544754",43.51947,68.56143,"ТЭЦ","highway/bus_stop"],["way/1071334311",43.51998,68.56154,"","amenity/parking"]]}

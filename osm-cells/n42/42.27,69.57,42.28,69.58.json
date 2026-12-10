@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":42.27,"west":69.57,"north":42.28,"east":69.58},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12966299720",42.27273,69.575,"Наурызым","highway/bus_stop"],["way/456769765",42.27785,69.5712,"СИЗО","amenity/prison"]]}

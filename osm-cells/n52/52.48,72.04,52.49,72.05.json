@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.48,"west":72.04,"north":52.49,"east":72.05},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1857720076",52.48137,72.04697,"Химзавод","public_transport/station"],["way/249252885",52.48202,72.04725,"","public_transport/platform"]]}

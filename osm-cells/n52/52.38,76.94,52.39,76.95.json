@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.38,"west":76.94,"north":52.39,"east":76.95},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1466469187",52.38261,76.94647,"","amenity/parking"],["node/13450166639",52.38351,76.9411,"РМЦ Химпром","public_transport/stop_position"]]}

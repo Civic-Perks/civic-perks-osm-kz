@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.18,"west":55.1,"north":45.19,"east":55.11},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3730534893",45.18455,55.10879,"Старый Бейнеу","amenity/place_of_worship"],["way/251454569",45.18525,55.1051,"Бекет Ата","landuse/cemetery"]]}

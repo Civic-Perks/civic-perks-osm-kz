@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.45,"west":82.36,"north":45.46,"east":82.37},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1054728454",45.45825,82.36302,"","public_transport/platform"],["node/4064729705",45.45867,82.363,"Разъезд №19","public_transport/station"]]}

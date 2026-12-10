@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":42.92,"west":71.36,"north":42.93,"east":71.37},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/460074135",42.92025,71.36614,"Инфекционная больница","amenity/hospital"],["node/9047342853",42.92439,71.36238,"","amenity/atm"]]}

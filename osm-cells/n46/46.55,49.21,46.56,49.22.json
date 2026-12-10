@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.55,"west":49.21,"north":46.56,"east":49.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1000623181",46.5513,49.21013,"","amenity/townhall"],["node/10047386096",46.55578,49.21276,"Тениз","highway/bus_stop"]]}

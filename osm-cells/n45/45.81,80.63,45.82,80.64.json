@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.81,"west":80.63,"north":45.82,"east":80.64},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7824056728",45.81725,80.63394,"","amenity/vehicle_ramp"],["way/321514690",45.81802,80.63858,"Арман","landuse/residential"]]}

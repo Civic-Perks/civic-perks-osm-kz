@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.17,"west":51.42,"north":51.18,"east":51.43},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7385860561",51.17699,51.42244,"","public_transport/stop_position"],["way/412952728",51.17885,51.42413,"Терек","landuse/allotments"]]}

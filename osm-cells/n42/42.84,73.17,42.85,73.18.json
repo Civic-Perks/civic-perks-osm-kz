@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":42.84,"west":73.17,"north":42.85,"east":73.18},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1786915756",42.84573,73.1765,"","amenity/bicycle_parking"],["way/1552582892",42.84771,73.17078,"Средняя школа № 44","amenity/school"]]}

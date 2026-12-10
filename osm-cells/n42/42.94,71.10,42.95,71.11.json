@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":42.94,"west":71.1,"north":42.95,"east":71.11},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/235419878",42.94639,71.10356,"НДФЗ","landuse/industrial"],["node/7071870713",42.94748,71.10463,"У завод","railway/yard"]]}
