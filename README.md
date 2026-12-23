@@ -4,8 +4,9 @@ The named places and the cities of **Kazakhstan** (KZ), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 189,399 places in 19 part(s) of this repository
+- 190,367 places in 19 part(s) of this repository
 - 15,952 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 15,039 transport stops and 403 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **109 cities**, **229 towns** and 15,614 smaller settlements, 15,952 rows in all:
+The cities and towns this repository names — **109 cities**, **230 towns** and 15,613 smaller settlements, 15,952 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -213,7 +214,7 @@ The cities and towns this repository names — **109 cities**, **229 towns** and
 | Кенесары | town | 51.1051 | 66.3214 |
 | Кентау | town | 43.5107 | 68.5006 |
 | Кеңқияқ | town | 48.6075 | 57.1139 |
-| Кеңқияқ | town | 48.6088 | 57.1123 |
+| Кеңқияқ | town | 48.6102 | 57.1117 |
 | Красногор | town | 52.2433 | 66.5137 |
 | Красногор | town | 52.2439 | 66.5130 |
 | Круглоозёрное | town | 51.0783 | 51.2822 |
@@ -274,6 +275,7 @@ The cities and towns this repository names — **109 cities**, **229 towns** and
 | Торгай | town | 49.6315 | 63.4833 |
 | Тұрар Рысқұлов ауылы | town | 42.5344 | 70.3502 |
 | Тұрар Рысқұлов ауылы | town | 42.5400 | 70.3436 |
+| Төретам | town | 45.6511 | 63.3163 |
 | Форт-Шевченко | town | 44.5035 | 50.2638 |
 | Хромтау | town | 50.2578 | 58.4327 |
 | Хромтау | town | 50.2601 | 58.4450 |
@@ -282,7 +284,7 @@ The cities and towns this repository names — **109 cities**, **229 towns** and
 | Шардара | town | 41.2655 | 67.9609 |
 | Шахан | town | 49.8187 | 72.6548 |
 | Шахан | town | 49.8187 | 72.6506 |
-| Шаян | town | 43.0323 | 69.3808 |
+| Шаян | town | 43.0323 | 69.3807 |
 | Шаған | town | 50.6094 | 79.2310 |
 | Шаңтөбе | town | 52.4531 | 68.1767 |
 | Шаңтөбе | town | 52.4579 | 68.1810 |

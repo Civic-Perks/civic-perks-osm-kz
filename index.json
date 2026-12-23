@@ -4,147 +4,147 @@
   "iso": "KZ",
   "name": "Kazakhstan"
  },
- "at": "2026-12-09T16:12:02Z",
+ "at": "2026-12-23T12:34:52Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 189399,
+ "count": 190367,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 9642,
-   "bytes": 899785,
+   "count": 9644,
+   "bytes": 899757,
    "south": 39.6202,
-   "north": 42.4273
+   "north": 42.4272
   },
   {
    "file": "places/part-0002.json",
-   "count": 9852,
-   "bytes": 899754,
-   "south": 42.4272,
+   "count": 9854,
+   "bytes": 899768,
+   "south": 42.4271,
    "north": 43.168
   },
   {
    "file": "places/part-0003.json",
-   "count": 10547,
-   "bytes": 899753,
+   "count": 10552,
+   "bytes": 899802,
    "south": 43.1679,
-   "north": 43.2354
+   "north": 43.2353
   },
   {
    "file": "places/part-0004.json",
-   "count": 10363,
-   "bytes": 899821,
-   "south": 43.2353,
-   "north": 43.2689
+   "count": 10362,
+   "bytes": 899762,
+   "south": 43.2352,
+   "north": 43.2687
   },
   {
    "file": "places/part-0005.json",
-   "count": 10013,
-   "bytes": 899779,
-   "south": 43.2688,
-   "north": 43.3507
+   "count": 10016,
+   "bytes": 899915,
+   "south": 43.2686,
+   "north": 43.3503
   },
   {
    "file": "places/part-0006.json",
-   "count": 10933,
-   "bytes": 899748,
-   "south": 43.3506,
-   "north": 43.6793
+   "count": 10949,
+   "bytes": 899805,
+   "south": 43.3502,
+   "north": 43.6771
   },
   {
    "file": "places/part-0007.json",
-   "count": 10671,
-   "bytes": 899741,
-   "south": 43.6792,
-   "north": 44.8863
+   "count": 10984,
+   "bytes": 899765,
+   "south": 43.677,
+   "north": 44.8949
   },
   {
    "file": "places/part-0008.json",
-   "count": 10719,
-   "bytes": 899849,
-   "south": 44.8862,
-   "north": 46.0749
+   "count": 10737,
+   "bytes": 899746,
+   "south": 44.8948,
+   "north": 46.1094
   },
   {
    "file": "places/part-0009.json",
-   "count": 10518,
-   "bytes": 899807,
-   "south": 46.0748,
-   "north": 47.3599
+   "count": 10492,
+   "bytes": 899806,
+   "south": 46.1095,
+   "north": 47.4624
   },
   {
    "file": "places/part-0010.json",
-   "count": 10245,
-   "bytes": 899837,
-   "south": 47.3599,
-   "north": 49.4144
+   "count": 10293,
+   "bytes": 899766,
+   "south": 47.4624,
+   "north": 49.4196
   },
   {
    "file": "places/part-0011.json",
-   "count": 9150,
-   "bytes": 899960,
-   "south": 49.4144,
-   "north": 49.9014
+   "count": 9149,
+   "bytes": 899745,
+   "south": 49.42,
+   "north": 49.9018
   },
   {
    "file": "places/part-0012.json",
-   "count": 9702,
-   "bytes": 899776,
-   "south": 49.9013,
-   "north": 50.2811
+   "count": 9717,
+   "bytes": 899752,
+   "south": 49.9017,
+   "north": 50.2812
   },
   {
    "file": "places/part-0013.json",
-   "count": 9636,
-   "bytes": 899753,
-   "south": 50.281,
-   "north": 50.5664
+   "count": 9609,
+   "bytes": 899749,
+   "south": 50.2811,
+   "north": 50.5657
   },
   {
    "file": "places/part-0014.json",
-   "count": 10318,
-   "bytes": 899732,
-   "south": 50.5663,
-   "north": 51.1309
+   "count": 10436,
+   "bytes": 899889,
+   "south": 50.5657,
+   "north": 51.1287
   },
   {
    "file": "places/part-0015.json",
-   "count": 9530,
-   "bytes": 899799,
-   "south": 51.1309,
-   "north": 51.2008
+   "count": 9627,
+   "bytes": 899788,
+   "south": 51.1286,
+   "north": 51.1962
   },
   {
    "file": "places/part-0016.json",
-   "count": 8926,
-   "bytes": 899737,
-   "south": 51.2007,
-   "north": 51.804
+   "count": 8877,
+   "bytes": 899735,
+   "south": 51.1962,
+   "north": 51.7376
   },
   {
    "file": "places/part-0017.json",
-   "count": 9862,
-   "bytes": 899768,
-   "south": 51.8039,
-   "north": 52.6535
+   "count": 9842,
+   "bytes": 899753,
+   "south": 51.7377,
+   "north": 52.6239
   },
   {
    "file": "places/part-0018.json",
-   "count": 9524,
-   "bytes": 899786,
-   "south": 52.6538,
-   "north": 53.2852
+   "count": 9578,
+   "bytes": 899792,
+   "south": 52.624,
+   "north": 53.2815
   },
   {
    "file": "places/part-0019.json",
-   "count": 9248,
-   "bytes": 857208,
-   "south": 53.2852,
+   "count": 9649,
+   "bytes": 898777,
+   "south": 53.2815,
    "north": 55.4657
   }
  ],
- "bytes": 17053393,
+ "bytes": 17094872,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -155,22 +155,31 @@
    {
     "file": "cities/part-0001.json",
     "count": 8390,
-    "bytes": 899746,
+    "bytes": 899750,
     "south": 40.56,
-    "north": 49.7669
+    "north": 49.7676
    },
    {
     "file": "cities/part-0002.json",
     "count": 7562,
-    "bytes": 833186,
-    "south": 49.7675,
+    "bytes": 833179,
+    "south": 49.768,
     "north": 55.4863
    }
   ],
-  "bytes": 1732932
+  "bytes": 1732929
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T12:34:52Z",
+  "count": 15039,
+  "routes": 403,
+  "parts": 3,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-kz",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 34850
+ "cells": 34788
 }
